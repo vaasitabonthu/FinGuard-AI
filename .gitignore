@@ -1,0 +1,13 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local Streamlit state
+.streamlit/secrets.toml
+
+# Development files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
