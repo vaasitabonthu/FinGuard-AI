@@ -1,8 +1,12 @@
-# FinGuard AI
+﻿# FinGuard AI
 
 An end-to-end fraud operations and analytics application built with Streamlit. FinGuard AI helps analysts prioritise suspicious transactions, review model signals, document decisions, score files in batches, and understand model outputs with SHAP.
 
-> **Portfolio project:** This application uses the anonymised Credit Card Fraud Detection dataset and is intended for demonstration and learning—not production fraud decisions.
+> **Portfolio project:** This application uses the anonymised Credit Card Fraud Detection dataset and is intended for demonstration and learningâ€”not production fraud decisions.
+
+## Live demo
+
+Try the deployed application: [FinGuard AI on Streamlit Community Cloud](https://finguard-ai-62pppq8ketkgzfdwoiyzzc.streamlit.app)
 
 ## Highlights
 
@@ -24,15 +28,15 @@ An end-to-end fraud operations and analytics application built with Streamlit. F
 
 ```text
 Finance-Fraud-Detection/
-├── app.py                         # Streamlit landing page
-├── pages/                         # Dashboard, triage, analysis, and SHAP pages
-├── datasets/creditcard.csv        # Anonymised source dataset
-├── models/
-│   ├── best_model.pkl             # Best trained model
-│   ├── model_comparison.csv       # Evaluation results
-│   └── train_models.py            # Training script
-├── reports/images/                # Model evaluation visuals
-└── .streamlit/config.toml         # Light UI theme
+â”œâ”€â”€ app.py                         # Streamlit landing page
+â”œâ”€â”€ pages/                         # Dashboard, triage, analysis, and SHAP pages
+â”œâ”€â”€ datasets/creditcard.csv        # Anonymised source dataset
+â”œâ”€â”€ models/
+â”‚   â”œâ”€â”€ best_model.pkl             # Best trained model
+â”‚   â”œâ”€â”€ model_comparison.csv       # Evaluation results
+â”‚   â””â”€â”€ train_models.py            # Training script
+â”œâ”€â”€ reports/images/                # Model evaluation visuals
+â””â”€â”€ .streamlit/config.toml         # Light UI theme
 ```
 
 ## Installation
@@ -89,7 +93,7 @@ The experiments are ranked by F1 score, a more meaningful metric than accuracy f
 
 ## Dataset
 
-The project uses the [Credit Card Fraud Detection dataset on Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud). It contains anonymised PCA-transformed features (`V1`–`V28`), transaction time, amount, and a binary `Class` label.
+The project uses the [Credit Card Fraud Detection dataset on Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud). It contains anonymised PCA-transformed features (`V1`â€“`V28`), transaction time, amount, and a binary `Class` label.
 
 - Transactions: 284,807
 - Confirmed fraud cases: 492
@@ -109,7 +113,7 @@ This refreshes `best_model.pkl` and `model_comparison.csv` using the stored trai
 ## Important limitations
 
 - The data is anonymised, so there is no customer, merchant, device, or location context.
-- The UI’s case decisions are stored only for the current browser session.
+- The UIâ€™s case decisions are stored only for the current browser session.
 - A fraud score is decision support, not an automatic approval/decline decision.
 - Production use requires secure data handling, monitoring, bias testing, threshold calibration, alert audit trails, and human-review controls.
 
@@ -119,4 +123,5 @@ This refreshes `best_model.pkl` and `model_comparison.csv` using the stored trai
 
 ## Technology stack
 
-Python · Streamlit · Pandas · NumPy · Scikit-learn · XGBoost · LightGBM · SHAP · Matplotlib · Plotly
+Python Â· Streamlit Â· Pandas Â· NumPy Â· Scikit-learn Â· XGBoost Â· LightGBM Â· SHAP Â· Matplotlib Â· Plotly
+
